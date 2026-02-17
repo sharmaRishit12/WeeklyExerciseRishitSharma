@@ -1,0 +1,54 @@
+// Level1Practice.java
+class Level1Practice {
+    public static void main(String[] args) {
+        // -------------------------------
+        // Problem 1: Find Age of Harry
+        // -------------------------------
+        String personName = "Harry";
+        int birthYear = 2000;
+        int currentYear = 2024;
+        int age = currentYear - birthYear;
+
+        System.out.println("Problem 1:");
+        System.out.println(personName + "'s age in " + currentYear + " is " + age);
+        System.out.println("-----------------------------------");
+
+        // -------------------------------
+        // Problem 2: Average Marks in PCM
+        // -------------------------------
+        String studentName = "Sam";
+        double mathsMarks = 94;
+        double physicsMarks = 95;
+        double chemistryMarks = 96;
+        double totalMarks = mathsMarks + physicsMarks + chemistryMarks;
+        double averageMarks = totalMarks / 3;
+
+        System.out.println("Problem 2:");
+        System.out.println(studentName + "'s average mark in PCM is " + averageMarks);
+        System.out.println("-----------------------------------");
+
+        // -------------------------------
+        // Problem 3: Convert KM to Miles
+        // -------------------------------
+        double distanceInKm = 10.8;
+        double kmToMilesFactor = 1.6;
+        double distanceInMiles = distanceInKm * kmToMilesFactor;
+
+        System.out.println("Problem 3:");
+        System.out.println("The distance " + distanceInKm + " km in miles is " + distanceInMiles);
+        System.out.println("-----------------------------------");
+
+        // -------------------------------
+        // Problem 4: Profit & Profit Percentage
+        // -------------------------------
+        double costPrice = 129;
+        double sellingPrice = 191;
+        double profit = sellingPrice - costPrice;
+        double profitPercentage = (profit / costPrice) * 100;
+
+        System.out.println("Problem 4:");
+        System.out.println("The Cost Price is INR " + costPrice + " and Selling Price is INR " + sellingPrice);
+        System.out.println("The Profit is INR " + profit + " and the Profit Percentage is " + profitPercentage);
+        System.out.println("-----------------------------------");
+    }
+}
