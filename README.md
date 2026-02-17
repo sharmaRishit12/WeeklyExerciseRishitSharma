@@ -1,0 +1,2 @@
+# WeeklyExerciseRishitSharma
+Weekly Exercises
